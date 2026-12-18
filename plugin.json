@@ -1,0 +1,17 @@
+{
+  "name": "ent-branch-rep-location-setup",
+  "displayName": "Thành lập Chi nhánh, Văn phòng đại diện và Địa điểm kinh doanh",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ent-branch-rep-location-setup",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thành lập Chi nhánh, Văn phòng đại diện và Địa điểm kinh doanh - Hỗ trợ phân biệt chức năng pháp lý và nghĩa vụ thuế giữa Chi nhánh | AI Skill Pháp lý DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ent-branch-rep-location-setup cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ent-branch-rep-location-setup"
+  ]
+}
